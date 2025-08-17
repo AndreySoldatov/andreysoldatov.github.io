@@ -1,4 +1,4 @@
-base_url = "https://rks-digital-lair.pages.dev"
+base_url = "https://as-digital-lair.pages.dev"
 
 generate_feeds = true
 compile_sass = true
