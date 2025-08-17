@@ -1,0 +1,47 @@
+base_url = "https://rks-digital-lair.pages.dev"
+
+generate_feeds = true
+compile_sass = true
+minify_html = true
+build_search_index = true
+theme = "tabi"
+default_language = "en"
+title = "Andrey's Digital Lair"
+author = "Andrey Soldatov"
+taxonomies = [{ name = "tags", feed = true }]
+
+[search]
+include_title = true
+include_description = true
+include_path = true
+include_content = true
+
+[languages.ru]
+title = "Андреево логово"
+taxonomies = [{ name = "tags", feed = true }]
+build_search_index = true
+generate_feeds = true
+
+[markdown]
+highlight_code = true
+highlight_theme = "css"
+external_links_class = "external"
+
+[extra]
+menu = [
+    { name = "blog", url = "blog", trailing_slash = true },
+    { name = "tags", url = "tags", trailing_slash = true },
+    { name = "projects", url = "projects", trailing_slash = true },
+]
+email = "cXdlcjQxMzJxd2VyQGdtYWlsLmNvbQ=="
+socials = [
+    { name = "github", url = "https://github.com/AndreySoldatov", icon = "github" },
+]
+tag_sorting = "frequency"
+favicon_emoji = "🐖"
+stylesheets = ["css/custom.css"]
+quick_navigation_buttons = true
+iine = true
+skin = "raspberry-pie"
+copyright = "© $CURRENT_YEAR $AUTHOR $SEPARATOR Unless otherwise noted, the content in this website is available under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license."
+footnote_backlinks = true
