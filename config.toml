@@ -41,7 +41,6 @@ tag_sorting = "frequency"
 favicon_emoji = "🐖"
 stylesheets = ["css/custom.css"]
 quick_navigation_buttons = true
-iine = true
 skin = "raspberry-pie"
 copyright = "© $CURRENT_YEAR $AUTHOR $SEPARATOR Unless otherwise noted, the content in this website is available under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license."
 footnote_backlinks = true
