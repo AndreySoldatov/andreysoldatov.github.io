@@ -28,21 +28,21 @@
         --bg-3: #ffffff;
 
         --rosewater: rgb(255, 88, 59); 
-        --flamingo: black;
-        --pink: black;
-        --mauve: black;
-        --red: rgb(255, 0, 0);
-        --maroon: rgb(0, 0, 0);
+        --flamingo: rgb(37, 77, 255);
+        --pink: rgb(37, 77, 255);
+        --mauve: rgb(255, 25, 25);
+        --red: rgb(255, 25, 25);
+        --maroon: rgb(255, 88, 59);
         --peach: rgb(0, 0, 0);
-        --yellow: rgb(255, 0, 0);
+        --yellow: rgb(255, 25, 25);
         --green: rgb(255, 160, 51);
         --teal: rgb(94, 49, 199);
         --sky: rgb(50, 197, 255);
         --blue: rgb(94, 49, 199);
-        --lavender: black;
-        --text: black;
+        --lavender: rgb(27, 124, 43);
+        --text: rgb(0, 0, 0);
         /* comment */
-        --overlay0: #8b8b8b;
+        --overlay0: #a5a5a5;
         --codeblock-bg: white;
     }
 
@@ -74,18 +74,18 @@
         --bg-3: #0f0f0f;
 
         --rosewater: rgb(255, 125, 103); 
-        --flamingo: rgb(255, 255, 255);
-        --pink: rgb(255, 255, 255);
-        --mauve: rgb(255, 255, 255);
+        --flamingo: rgb(63, 98, 255);
+        --pink: rgb(63, 98, 255);
+        --mauve: rgb(255, 58, 58);
         --red: rgb(255, 58, 58);
-        --maroon: rgb(255, 255, 255);
-        --peach: rgb(255, 255, 255);
+        --maroon: rgb(255, 125, 103);
+        --peach: #666666;
         --yellow: rgb(255, 58, 58);
         --green: rgb(255, 160, 51);
-        --teal: rgb(154, 111, 255);
+        --teal: rgb(185, 111, 255);
         --sky: rgb(50, 197, 255);
-        --blue: rgb(154, 111, 255);
-        --lavender: rgb(21, 255, 0);
+        --blue: rgb(185, 111, 255);
+        --lavender: rgb(42, 146, 77);
         --text: rgb(255, 255, 255);
         /* comment */
         --overlay0: #666666;
@@ -148,4 +148,22 @@ table {
     summary {
         font-family: inherit !important;
     }
+}
+
+#banner-home-img {
+    filter: grayscale(1.0) brightness(1.2) contrast(1.2);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme=light]) #banner-home-img {
+        filter: grayscale(1.0) brightness(.8) contrast(1.2);
+    }
+    
+    :root:not([data-theme=light]) #banner-home-img:hover {
+        filter: brightness(.8) contrast(1.2);
+    }
+}
+
+#banner-home-img:hover {
+    filter: none;
 }
