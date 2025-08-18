@@ -1,40 +1,27 @@
-@font-face {
-    font-family: "Playfair";
-    src: url("/fonts/Playfair/PlayfairRomanVF.woff2") format("woff2-variations"),
-        url("/fonts/Playfair/PlayfairRomanVF.woff2") format("woff2");
-    font-weight: 100 900;
-    font-style: normal;
-    font-display: swap;
+.z-code {
+    border: 1px solid var(--primary-color);
+    border-radius: 0%;
 }
 
-@font-face {
-    font-family: "Playfair";
-    src: url("/fonts/Playfair/PlayfairItalicVF.woff2") format("woff2-variations"),
-        url("/fonts/Playfair/PlayfairItalicVF.woff2") format("woff2");
-    font-weight: 100 900;
-    font-style: italic;
-    font-display: swap;
-}
-
-.home-title {
-    font-family: "Playfair", serif;
-    font-weight: 600;
-}
-
-#banner-container-home #home-banner-text #home-banner-header {
-    font-family: "Playfair", serif;
-    font-weight: 700;
-    font-style: italic;
-}
-
-.section-title {
-    font-family: "Playfair", serif;
-    font-style: italic;
+a {
+    text-decoration: underline;
 }
 
 .article-title {
-    font-family: "Playfair", serif;
-    font-size: 3rem;
-    font-style: italic;
     font-weight: 700;
+    font-size: 3rem;
+}
+
+#banner-container-home #home-banner-text #home-banner-header {
+    font-weight: 700;
+    font-size: 3rem;
+}
+
+.home-title {
+    font-size: 1rem;
+    font-weight: 340;
+}
+
+.meta a {
+    text-decoration: underline;
 }

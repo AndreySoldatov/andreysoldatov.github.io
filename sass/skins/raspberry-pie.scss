@@ -2,32 +2,94 @@
 @mixin theme-variables($theme) {
     @if $theme =='light' {
         // Light theme colours.
-        --background-color: #EDF1D6;
-        --primary-color: #609966;
-        --text-color: #40513B;
-        --text-color-high-contrast: #b42555;
-        --meta-color: #40513B;
-        --hover-color: #EDF1D6;
+        // --background-color: #EDF1D6;
+        // --primary-color: #b42555;
+        // --text-color: #40513B;
+        // --text-color-high-contrast: #b42555;
+        // --meta-color: #40513B;
+        // --hover-color: #EDF1D6;
 
-        --bg-0: #f8fce3;
-        --bg-1: #d4dab7;
+        // --bg-0: #f8fce3;
+        // --bg-1: #d4dab7;
+        // // --bg-2: #EDF1D6;
+        // --bg-3: #f8fce3;
+
+        --background-color: #ffffff;
+        // --primary-color: #E43636;
+        --primary-color: #000000;
+        --text-color: #181818;
+        --text-color-high-contrast: #181818;
+        --meta-color: #181818;
+        --hover-color: #ffffff;
+
+        --bg-0: #ececec;
+        --bg-1: #e0e0e0;
         // --bg-2: #EDF1D6;
-        --bg-3: #f8fce3;
+        --bg-3: #ffffff;
+
+        --rosewater: rgb(255, 88, 59); 
+        --flamingo: black;
+        --pink: black;
+        --mauve: black;
+        --red: rgb(255, 0, 0);
+        --maroon: rgb(0, 0, 0);
+        --peach: rgb(0, 0, 0);
+        --yellow: rgb(255, 0, 0);
+        --green: rgb(255, 160, 51);
+        --teal: rgb(94, 49, 199);
+        --sky: rgb(50, 197, 255);
+        --blue: rgb(94, 49, 199);
+        --lavender: black;
+        --text: black;
+        /* comment */
+        --overlay0: #8b8b8b;
+        --codeblock-bg: white;
     }
 
     @else if $theme =='dark' {
         // Dark theme colours.
-        --background-color: #332f29;
-        --primary-color: #ef5a5a;
-        --text-color: #ffedcf;
-        --text-color-high-contrast: #ffedcf;
-        --meta-color: #ffedcf;
-        --hover-color: #332f29;
+        // --background-color: #332f29;
+        // --primary-color: #ef5a5a;
+        // --text-color: #ffedcf;
+        // --text-color-high-contrast: #ffedcf;
+        // --meta-color: #ffedcf;
+        // --hover-color: #332f29;
 
-        --bg-0: #24201b;
-        --bg-1: #4b4439;
+        // --bg-0: #24201b;
+        // --bg-1: #4b4439;
+        // // --bg-2: #EDF1D6;
+        // --bg-3: #24201b;
+
+        --background-color: #0f0f0f;
+        // --primary-color: #E43636;
+        --primary-color: #ffffff;
+        --text-color: #ffffff;
+        --text-color-high-contrast: #ffffff;
+        --meta-color: #ffffff;
+        --hover-color: #0f0f0f;
+
+        --bg-0: #181818;
+        --bg-1: #202020;
         // --bg-2: #EDF1D6;
-        --bg-3: #24201b;
+        --bg-3: #0f0f0f;
+
+        --rosewater: rgb(255, 125, 103); 
+        --flamingo: rgb(255, 255, 255);
+        --pink: rgb(255, 255, 255);
+        --mauve: rgb(255, 255, 255);
+        --red: rgb(255, 58, 58);
+        --maroon: rgb(255, 255, 255);
+        --peach: rgb(255, 255, 255);
+        --yellow: rgb(255, 58, 58);
+        --green: rgb(255, 160, 51);
+        --teal: rgb(154, 111, 255);
+        --sky: rgb(50, 197, 255);
+        --blue: rgb(154, 111, 255);
+        --lavender: rgb(21, 255, 0);
+        --text: rgb(255, 255, 255);
+        /* comment */
+        --overlay0: #666666;
+        --codeblock-bg: 0f0f0f;
     }
 }
 
@@ -46,5 +108,44 @@
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme='light']) {
         @include theme-variables('dark');
+    }
+}
+
+table {
+    margin: 1rem auto;
+    border: 1px solid black;
+    border-radius: 0px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    overflow: hidden;
+    font: inherit;
+    text-align: center;
+
+    th,
+    td {
+        border: 1px solid var(--primary-color);
+        padding-inline: 13px;
+        padding-block: 6px;
+        font-size: large;
+    }
+
+    thead tr {
+        background-color: var(--primary-color);
+        color: var(--hover-color);
+
+        code {
+            background-color: transparent;
+        }
+    }
+
+    tbody {
+        tr:nth-child(even) {
+            background-color: var(--bg-0);
+        }
+    }
+
+    details,
+    summary {
+        font-family: inherit !important;
     }
 }

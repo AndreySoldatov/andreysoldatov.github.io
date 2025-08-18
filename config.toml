@@ -45,3 +45,4 @@ iine = true
 skin = "raspberry-pie"
 copyright = "© $CURRENT_YEAR $AUTHOR $SEPARATOR Unless otherwise noted, the content in this website is available under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license."
 footnote_backlinks = true
+override_serif_with_sans = true
