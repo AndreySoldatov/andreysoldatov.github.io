@@ -38,7 +38,7 @@ socials = [
     { name = "github", url = "https://github.com/AndreySoldatov", icon = "github" },
 ]
 tag_sorting = "frequency"
-favicon_emoji = "🐖"
+favicon = "img/favicon.png"
 stylesheets = ["css/custom.css"]
 quick_navigation_buttons = true
 skin = "raspberry-pie"
