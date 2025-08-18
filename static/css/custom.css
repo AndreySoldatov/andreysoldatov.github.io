@@ -17,11 +17,33 @@ a {
     font-size: 3rem;
 }
 
-.home-title {
-    font-size: 1rem;
-    font-weight: 340;
-}
-
 .meta a {
     text-decoration: underline;
+}
+
+#banner-container-home #home-banner-text #banner-home-subtitle {
+    font-weight: 400;
+}
+
+.bloglist-meta ul {
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.bloglist-content div .description p {
+    font-weight: 400;
+}
+
+.bloglist-content div .bloglist-tags .tag {
+    font-weight: 400;
+    font-size: .75rem;
+}
+
+/* Navbar */
+.nav-links {
+    font-weight: 400;
+}
+.home-title {
+    font-size: 1rem;
+    font-weight: 400;
 }
