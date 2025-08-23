@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="https://andreysoldatov.github.io/feed_style.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+    <tabi:metadata xmlns:tabi="https://github.com/welpo/tabi">
+        <tabi:base_url>https:&#x2F;&#x2F;andreysoldatov.github.io</tabi:base_url>
+        <tabi:separator>
+            •
+        </tabi:separator>
+        <tabi:about_feeds>Это веб-фид, известный также как Atom-фид. Чтобы подписаться, скопируйте URL из адресной строки в ваш RSS-ридер. Посетите About Feeds для дополнительной информации и начала использования.</tabi:about_feeds>
+        <tabi:visit_the_site>Посетить веб-сайт</tabi:visit_the_site>
+        <tabi:recent_posts>Последние посты</tabi:recent_posts>
+        <tabi:last_updated_on>Обновлено $DATE</tabi:last_updated_on>
+        <tabi:default_theme></tabi:default_theme>
+        <tabi:post_listing_date>date</tabi:post_listing_date>
+        <tabi:current_section>Андреево логово</tabi:current_section>
+    </tabi:metadata><link rel="extra-stylesheet" href="https://andreysoldatov.github.io/skins/raspberry-pie.css?h=c109c820dfdde92e204c" /><title>Андреево логово</title>
+    <link href="https://andreysoldatov.github.io/ru/atom.xml" rel="self" type="application/atom+xml"/>
+    <link href="https://andreysoldatov.github.io/ru/" rel="alternate" type="text/html"/>
+    <generator uri="https://www.getzola.org/">Zola</generator><updated>2025-08-17T00:00:00+00:00</updated><id>https://andreysoldatov.github.io/ru/atom.xml</id><entry xml:lang="ru">
+        <title>Шейдер неба в Godot Часть 1 (Рабочее название)</title>
+        <published>2025-08-17T00:00:00+00:00</published>
+        <updated>2025-08-17T00:00:00+00:00</updated>
+        <author>
+            <name>Andrey Soldatov</name>
+        </author>
+        <link rel="alternate" href="https://andreysoldatov.github.io/ru/blog/godot-sky-shader/01/" type="text/html"/>
+        <id>https://andreysoldatov.github.io/ru/blog/godot-sky-shader/01/</id>
+        <summary type="html">Длиннопост о том, как я делал универсальный шейдер неба для движка Godot</summary>
+        </entry>
+</feed>
